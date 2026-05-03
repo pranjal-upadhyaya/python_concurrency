@@ -12,7 +12,7 @@ async def run():
     start_time = time.time()
     await download_all_sites(sites)
     duration = time.time() - start_time
-    message = f"Synchronous io run: Downloaded {len(sites)} sites in {duration} seconds"
+    message = f"Async io run: Downloaded {len(sites)} sites in {duration} seconds"
     print(message)
     with open("logger.txt", "a") as file:
         print(message, file=file)
